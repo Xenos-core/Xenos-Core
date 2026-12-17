@@ -13,7 +13,7 @@
 <table align="center">
   <tr>
     <td width="38%" align="center">
-      <img src=".github/assets/aizen.png" alt="Aizen" width="230" />
+      <img src=".github/assets/butterfly.png" alt="Ink butterfly" width="230" />
     </td>
     <td width="62%">
       <h3>Hey, I'm Alireza.</h3>
@@ -34,7 +34,7 @@
 
 <table>
   <tr>
-    <td width="68%">
+    <td>
       <h3>Top Projects <sub>(everything going according to plan)</sub></h3>
       <p>
         <a href="https://github.com/Xenos-core/Kernel-Practice-Core"><img src="https://img.shields.io/badge/KERNEL-0D0D0D?style=for-the-badge&logo=github&logoColor=white" alt="Kernel" /></a>
@@ -56,9 +56,6 @@
         <a href="https://github.com/Xenos-core/EconomyLogger"><img src="https://img.shields.io/badge/ECONOMYLOGGER-0D0D0D?style=for-the-badge&logo=github&logoColor=white" alt="EconomyLogger" /></a>
         Logs every Vault and EssentialsX transaction. I see every coin move.
       </p>
-    </td>
-    <td width="32%" align="center">
-      <img src=".github/assets/chess.png" alt="Ink chess king" width="200" />
     </td>
   </tr>
 </table>
@@ -87,17 +84,10 @@
   <a href="mailto:drakon1384000@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0D0D0D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-<table align="center">
-  <tr>
-    <td align="center" width="30%">
-      <img src=".github/assets/butterfly.png" alt="Ink butterfly" width="170" />
-    </td>
-    <td width="70%">
-      <blockquote>Bugs are not mistakes. They are features I haven't announced yet.</blockquote>
-      <blockquote>Every region thread runs exactly where I placed it. You just haven't noticed yet.</blockquote>
-    </td>
-  </tr>
-</table>
+> Bugs are not mistakes. They are features I haven't announced yet.
+
+> Every region thread runs exactly where I placed it. You just haven't noticed yet.
+
 
 <h2 align="center">Contribution</h2>
 
