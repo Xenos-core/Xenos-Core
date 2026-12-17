@@ -58,7 +58,7 @@
       </p>
     </td>
     <td width="32%" align="center">
-      <img src=".github/assets/mirror.png" alt="Shattered mirror" width="200" />
+      <img src=".github/assets/chess.png" alt="Ink chess king" width="200" />
     </td>
   </tr>
 </table>
